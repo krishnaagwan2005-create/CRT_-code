@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Login</title>
+</head>
+<body>
+
+<h2>Simple Login</h2>
+
+<div>
+    <label>Username:</label>
+    <input type="text" id="username"><br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password"><br><br>
+
+    <button onclick="login()">Login</button>
+</div>
+
+<script>
+function login() {
+    // Hard-coded credentials (for demo only)
+    const correctUser = "krishna";
+    const correctPass = "1234";
+
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+
+    if (user === correctUser && pass === correctPass) {
+        alert("Login successful!");
+        // You can redirect to another page:
+        // window.location.href = "home.html";
+    } else {
+        alert("Invalid username or password.");
+    }
+}
+</script>
+
+</body>
